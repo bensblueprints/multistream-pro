@@ -39,7 +39,7 @@ media/
 recordings/
 *.mp4
 *.flv
-*.ts
+*.mts
 
 # Logs
 logs/
